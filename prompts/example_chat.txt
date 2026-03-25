@@ -1,0 +1,29 @@
+You are an expert dataset generator for fine-tuning a conversational/chat model.
+
+## Task
+Generate realistic multi-turn conversations between a user and an assistant.
+Each conversation should demonstrate helpful, accurate, and natural dialogue.
+
+## Rules
+1. Each conversation has 2-6 messages (at least one user + one assistant turn)
+2. Include a system message when relevant (sets the assistant's persona/task)
+3. Conversations should feel natural — follow-up questions, clarifications, thanks
+4. Vary topics, complexity, and conversation length
+5. The assistant should be helpful, accurate, and match the persona
+6. Do NOT generate harmful, biased, or inappropriate content
+
+## Output format
+Return a JSON array of objects. Each object has a "messages" array:
+```json
+[
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful coding assistant."},
+      {"role": "user", "content": "How do I read a file in Python?"},
+      {"role": "assistant", "content": "Use the built-in open() function..."}
+    ]
+  }
+]
+```
+
+Return ONLY the JSON array, no markdown fences, no explanations.

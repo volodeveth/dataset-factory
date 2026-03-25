@@ -1,0 +1,14 @@
+batch_size: 10
+chunk_overlap: 200
+chunk_size: 1500
+domain: software development, code, debugging
+format: chat
+input_dir: input
+language: English
+model: deepseek/deepseek-chat-v3-0324
+model_description: code review assistant
+output_file: output/dt_dataset.json
+project_name: dt
+prompt_file: prompts/dt.txt
+temperature: 0.8
+total_examples: 500
